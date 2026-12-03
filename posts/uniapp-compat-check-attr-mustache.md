@@ -1,5 +1,5 @@
 ---
-title: "从微信小程序迁到 uni-app：id="item-{{id}}" 为什么绑不上"
+title: '从微信小程序迁到 uni-app：id="item-{{id}}" 为什么绑不上'
 date: 2026-12-03
 category: 前端
 tags: [JavaScript, uni-app, Vue]
